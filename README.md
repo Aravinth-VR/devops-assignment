@@ -119,3 +119,16 @@ If the model becomes 100x larger:
 - Use Kubernetes autoscaling
 - Separate API and worker nodes
 - Use distributed inference architecture
+
+
+## Tech Stack
+
+- Python
+- Flask
+- Docker
+- Docker Compose
+- Terraform
+
+## Infrastructure as Code
+
+Terraform configuration is available inside the infra/ directory.
